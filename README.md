@@ -7,9 +7,9 @@ LaTeX-шаблон статьи для сборника НИТУ «МИСиС»:
 
 ## Быстрый старт
 
-1. Откройте `article.tex`.
-2. Компилятор: **XeLaTeX** (локально подойдёт и tectonic).
-3. Заполните коды, название, авторов, аннотацию и ключевые слова.
+Текущая статья об обнаружении ошибочных измерений глубины находится в `article.tex`. Компилятор — **XeLaTeX** (локально подойдёт и Tectonic).
+
+Исходные рисунки и графики находятся в `figures/` и входят в архив для Overleaf.
 
 ### Overleaf
 
@@ -22,7 +22,7 @@ make dist
 
 1. New Project → Upload Project → `dist/misis-article.zip`.
 2. Menu → Compiler → **XeLaTeX**.
-3. Главный файл — `article.tex`. Заполните блоки и нажмите Recompile.
+3. Главный файл — `article.tex`. Нажмите Recompile.
 
 ### Локально
 
@@ -38,7 +38,7 @@ xelatex article.tex && xelatex article.tex
 
 Файл `misisarticle.cls` должен лежать рядом с вашим `.tex`.
 
-## Что заполнить в `article.tex`
+## Как использовать класс для своей статьи
 
 1. `\grnti{}`, `\asjc{}`, `\oecd{}` — коды, либо `{}`, если код не нужен.
 2. `\title{}` — название.
@@ -77,7 +77,8 @@ xelatex article.tex && xelatex article.tex
 
 | Файл | Назначение |
 |------|------------|
-| `article.tex` | Пустой шаблон |
+| `article.tex` | Текущая статья |
+| `figures/` | Рисунки текущей статьи |
 | `misisarticle.cls` | Класс оформления |
 | `example/` | Эталонная статья для проверки класса, в zip для Overleaf не входит |
 | `Makefile` | `make article`, `make example`, `make dist` |
@@ -111,7 +112,7 @@ make example
 # готовый PDF для просмотра: example/build/example.pdf
 ```
 
-Рядом с `example.tex` лежит ссылка `misisarticle.cls` на класс в корне, поэтому команда `\documentclass` такая же, как в шаблоне. PDF шаблона и примера можно скачать из артефактов [GitHub Actions](https://github.com/sadekovlar/misis-article-latex/actions): `article.pdf` и `example.pdf`.
+Рядом с `example.tex` лежит ссылка `misisarticle.cls` на класс в корне. PDF текущей статьи (`article.pdf`) и примера (`example.pdf`) можно скачать из артефактов [GitHub Actions](https://github.com/sadekovlar/misis-article-latex/actions).
 
 ## Чек-лист перед сдачей
 

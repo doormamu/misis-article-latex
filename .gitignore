@@ -12,6 +12,8 @@
 *.fdb_latexmk
 *.xdv
 *.pdf
+!/figures/scheme.pdf
+!/figures/example_new.pdf
 
 /build/
 example/build/*
